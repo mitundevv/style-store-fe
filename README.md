@@ -1,12 +1,30 @@
-# React + Vite
+# Style Store – Frontend (ReactJS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Giới thiệu
+Style Store là dự án website bán quần áo, balo được xây dựng trong quá trình học tập.
+Repository này chứa **phần Frontend**, được phát triển bằng **ReactJS**, giao tiếp với Backend thông qua **RESTful API**.
 
-Currently, two official plugins are available:
+Dự án nhằm mục tiêu rèn luyện kỹ năng Frontend, làm việc nhóm và quy trình phát triển phần mềm theo mô hình Agile.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Công nghệ sử dụng
+- ReactJS
+- JavaScript (ES6+)
+- HTML5, CSS3
+- Bootstrap
+- RESTful API
+- Git/GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Chức năng chính
+- Hiển thị danh sách sản phẩm
+- Thêm / sửa / xóa sản phẩm (giao diện)
+- Quản lý hóa đơn (giao diện)
+- Bán hàng online
+- Giao diện responsive trên nhiều kích thước màn hình
+
+---
+
+## Cấu trúc thư mục (tiêu biểu)
