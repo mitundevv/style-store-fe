@@ -26,5 +26,3 @@ Dự án nhằm mục tiêu rèn luyện kỹ năng Frontend, làm việc nhóm 
 - Giao diện responsive trên nhiều kích thước màn hình
 
 ---
-
-## Cấu trúc thư mục (tiêu biểu)
